@@ -3,7 +3,7 @@ use v6.d;
 # (Very) modified version of:
 # https://github.com/ugexe/Raku-Text--Levenshtein--Damerau/blob/main/t/dld.rakutest
 
-use lib <. lib>;
+# use lib <. lib>;
 use Math::DistanceFunctions::Edit;
 
 use Test;
